@@ -1,7 +1,7 @@
 ---
-title: APIs.io Is the First to License the API Evangelist Rating System
-link: http://apievangelist.com/2026/07/17/apis-io-is-the-first-to-license-the-api-evangelist-rating-system/
-published: '2026-07-17'
+title: OpenAPI Overlays for Compliance and Redaction Profiles
+link: http://apievangelist.com/2026/08/17/openapi-overlays-for-compliance-and-redaction-profiles/
+published: '2026-08-17'
 provider: api-evangelist
 repo: https://github.com/api-evangelist/api-evangelist
 domain: apievangelist.com
